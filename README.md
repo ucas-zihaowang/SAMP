@@ -1,2 +1,2 @@
 # SAMP
-Swarm Apative Motion Planning
+Swarm Adaptive Motion Planning
